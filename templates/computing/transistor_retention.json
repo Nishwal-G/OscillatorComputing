@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "count": 2,
+  "block_duration": 65.0,
+  "window": 10.0,
+  "stride": 1.0,
+  "settling_time": 20.0,
+  "weights": {
+    "on": 1.0,
+    "off": 1.0
+  }
+}
