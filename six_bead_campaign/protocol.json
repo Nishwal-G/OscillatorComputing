@@ -1,0 +1,5306 @@
+{
+ "cell_001": {
+  "cell": {
+   "id": "cell_001",
+   "model": "saved",
+   "value": -1.2217304763960306,
+   "control_fraction": 1.0,
+   "protocol": {
+    "version": 1,
+    "control_ratio": 0.5,
+    "fractions": [
+     0,
+     0.35,
+     0.5,
+     0.65,
+     1
+    ],
+    "stationary": {
+     "duration": 619.51443,
+     "window": [
+      60,
+      95
+     ]
+    },
+    "phase": {
+     "time": 40,
+     "pre": [
+      25,
+      35
+     ],
+     "post": [
+      65,
+      619.145
+     ],
+     "shifts": [
+      -0.7853981633974483,
+      0.7853981633974483
+     ]
+    },
+    "cycles": {
+     "count": 3,
+     "block_duration": 584.145,
+     "window": 10,
+     "stride": 1,
+     "dwell_windows": 3
+    },
+    "criteria": {
+     "on_min": 0.95,
+     "off_max": 0.3,
+     "frequency_tolerance": 0.01,
+     "max_slips": 0,
+     "slip_hysteresis": 0.7853981633974483
+    },
+    "weights": {
+     "contrast": 1,
+     "difference": 1,
+     "phase": 1,
+     "off": 2,
+     "on": 2,
+     "leakage": 2,
+     "input": 2,
+     "monotonicity": 0.5,
+     "cycles": 1
+    },
+    "objective_cycles": false,
+    "training_disorder": 0.0,
+    "robustness": {
+     "stiffness_fractions": [
+      0,
+      0.05,
+      0.1
+     ],
+     "temperature_offsets": [
+      0,
+      0.01,
+      0.1
+     ]
+    },
+    "map": {
+     "frequency_ratios": [
+      0.9,
+      0.95,
+      1,
+      1.05,
+      1.1
+     ],
+     "control_fractions": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+     ]
+    }
+   },
+   "settle": 20.0,
+   "outputs": [
+    5
+   ],
+   "input": 0
+  },
+  "tasks": {
+   "high_base": {
+    "id": "cell_001_r000_high_base",
+    "cell": "cell_001",
+    "repeat": 0,
+    "mode": "high_base",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 60,
+      "stop": 619.145,
+      "on": true
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 0.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -1.2217304763960306,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     }
+    ],
+    "duration": 619.51443
+   },
+   "high_negative": {
+    "id": "cell_001_r000_high_negative",
+    "cell": "cell_001",
+    "repeat": 0,
+    "mode": "high_negative",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 60,
+      "stop": 619.145,
+      "on": true
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 0.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 40,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -1.2217304763960306,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": -0.7853981633974483,
+      "start": 40,
+      "stop": 619.51443,
+      "waveform": "square"
+     }
+    ],
+    "duration": 619.51443
+   },
+   "high_positive": {
+    "id": "cell_001_r000_high_positive",
+    "cell": "cell_001",
+    "repeat": 0,
+    "mode": "high_positive",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 60,
+      "stop": 619.145,
+      "on": true
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 0.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 40,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -1.2217304763960306,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0.7853981633974483,
+      "start": 40,
+      "stop": 619.51443,
+      "waveform": "square"
+     }
+    ],
+    "duration": 619.51443
+   },
+   "cycles": {
+    "id": "cell_001_r000_cycles",
+    "cell": "cell_001",
+    "repeat": 0,
+    "mode": "cycles",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 1.0,
+      "stop": 585.145,
+      "on": false,
+      "amplitude": 0.0
+     },
+     {
+      "index": 1,
+      "start": 585.145,
+      "stop": 1169.29,
+      "on": true,
+      "amplitude": 1.5
+     },
+     {
+      "index": 2,
+      "start": 1169.29,
+      "stop": 1753.435,
+      "on": false,
+      "amplitude": 0.0
+     },
+     {
+      "index": 3,
+      "start": 1753.435,
+      "stop": 2337.58,
+      "on": true,
+      "amplitude": 1.5
+     },
+     {
+      "index": 4,
+      "start": 2337.58,
+      "stop": 2921.725,
+      "on": false,
+      "amplitude": 0.0
+     },
+     {
+      "index": 5,
+      "start": 2921.725,
+      "stop": 3505.87,
+      "on": true,
+      "amplitude": 1.5
+     },
+     {
+      "index": 6,
+      "start": 3505.87,
+      "stop": 4090.015,
+      "on": false,
+      "amplitude": 0.0
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 20.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 4090.38443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": -1.2217304763960306,
+      "start": 1.0,
+      "stop": 585.145,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -1.2217304763960306,
+      "start": 585.145,
+      "stop": 1169.29,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": -1.2217304763960306,
+      "start": 1169.29,
+      "stop": 1753.435,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -1.2217304763960306,
+      "start": 1753.435,
+      "stop": 2337.58,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": -1.2217304763960306,
+      "start": 2337.58,
+      "stop": 2921.725,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -1.2217304763960306,
+      "start": 2921.725,
+      "stop": 3505.87,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": -1.2217304763960306,
+      "start": 3505.87,
+      "stop": 4090.015,
+      "waveform": "square"
+     }
+    ],
+    "duration": 4090.38443
+   },
+   "control_only": {
+    "id": "cell_001_r000_control_only",
+    "cell": "cell_001",
+    "repeat": 0,
+    "mode": "control_only",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 60,
+      "stop": 619.145,
+      "on": false
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 0.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -1.2217304763960306,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     }
+    ],
+    "duration": 619.51443
+   }
+  }
+ },
+ "cell_002": {
+  "cell": {
+   "id": "cell_002",
+   "model": "saved",
+   "value": -1.1344640137963142,
+   "control_fraction": 1.0,
+   "protocol": {
+    "version": 1,
+    "control_ratio": 0.5,
+    "fractions": [
+     0,
+     0.35,
+     0.5,
+     0.65,
+     1
+    ],
+    "stationary": {
+     "duration": 619.51443,
+     "window": [
+      60,
+      95
+     ]
+    },
+    "phase": {
+     "time": 40,
+     "pre": [
+      25,
+      35
+     ],
+     "post": [
+      65,
+      619.145
+     ],
+     "shifts": [
+      -0.7853981633974483,
+      0.7853981633974483
+     ]
+    },
+    "cycles": {
+     "count": 3,
+     "block_duration": 584.145,
+     "window": 10,
+     "stride": 1,
+     "dwell_windows": 3
+    },
+    "criteria": {
+     "on_min": 0.95,
+     "off_max": 0.3,
+     "frequency_tolerance": 0.01,
+     "max_slips": 0,
+     "slip_hysteresis": 0.7853981633974483
+    },
+    "weights": {
+     "contrast": 1,
+     "difference": 1,
+     "phase": 1,
+     "off": 2,
+     "on": 2,
+     "leakage": 2,
+     "input": 2,
+     "monotonicity": 0.5,
+     "cycles": 1
+    },
+    "objective_cycles": false,
+    "training_disorder": 0.0,
+    "robustness": {
+     "stiffness_fractions": [
+      0,
+      0.05,
+      0.1
+     ],
+     "temperature_offsets": [
+      0,
+      0.01,
+      0.1
+     ]
+    },
+    "map": {
+     "frequency_ratios": [
+      0.9,
+      0.95,
+      1,
+      1.05,
+      1.1
+     ],
+     "control_fractions": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+     ]
+    }
+   },
+   "settle": 20.0,
+   "outputs": [
+    5
+   ],
+   "input": 0
+  },
+  "tasks": {
+   "high_base": {
+    "id": "cell_002_r000_high_base",
+    "cell": "cell_002",
+    "repeat": 0,
+    "mode": "high_base",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 60,
+      "stop": 619.145,
+      "on": true
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 0.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -1.1344640137963142,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     }
+    ],
+    "duration": 619.51443
+   },
+   "high_negative": {
+    "id": "cell_002_r000_high_negative",
+    "cell": "cell_002",
+    "repeat": 0,
+    "mode": "high_negative",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 60,
+      "stop": 619.145,
+      "on": true
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 0.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 40,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -1.1344640137963142,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": -0.7853981633974483,
+      "start": 40,
+      "stop": 619.51443,
+      "waveform": "square"
+     }
+    ],
+    "duration": 619.51443
+   },
+   "high_positive": {
+    "id": "cell_002_r000_high_positive",
+    "cell": "cell_002",
+    "repeat": 0,
+    "mode": "high_positive",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 60,
+      "stop": 619.145,
+      "on": true
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 0.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 40,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -1.1344640137963142,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0.7853981633974483,
+      "start": 40,
+      "stop": 619.51443,
+      "waveform": "square"
+     }
+    ],
+    "duration": 619.51443
+   },
+   "cycles": {
+    "id": "cell_002_r000_cycles",
+    "cell": "cell_002",
+    "repeat": 0,
+    "mode": "cycles",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 1.0,
+      "stop": 585.145,
+      "on": false,
+      "amplitude": 0.0
+     },
+     {
+      "index": 1,
+      "start": 585.145,
+      "stop": 1169.29,
+      "on": true,
+      "amplitude": 1.5
+     },
+     {
+      "index": 2,
+      "start": 1169.29,
+      "stop": 1753.435,
+      "on": false,
+      "amplitude": 0.0
+     },
+     {
+      "index": 3,
+      "start": 1753.435,
+      "stop": 2337.58,
+      "on": true,
+      "amplitude": 1.5
+     },
+     {
+      "index": 4,
+      "start": 2337.58,
+      "stop": 2921.725,
+      "on": false,
+      "amplitude": 0.0
+     },
+     {
+      "index": 5,
+      "start": 2921.725,
+      "stop": 3505.87,
+      "on": true,
+      "amplitude": 1.5
+     },
+     {
+      "index": 6,
+      "start": 3505.87,
+      "stop": 4090.015,
+      "on": false,
+      "amplitude": 0.0
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 20.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 4090.38443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": -1.1344640137963142,
+      "start": 1.0,
+      "stop": 585.145,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -1.1344640137963142,
+      "start": 585.145,
+      "stop": 1169.29,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": -1.1344640137963142,
+      "start": 1169.29,
+      "stop": 1753.435,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -1.1344640137963142,
+      "start": 1753.435,
+      "stop": 2337.58,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": -1.1344640137963142,
+      "start": 2337.58,
+      "stop": 2921.725,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -1.1344640137963142,
+      "start": 2921.725,
+      "stop": 3505.87,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": -1.1344640137963142,
+      "start": 3505.87,
+      "stop": 4090.015,
+      "waveform": "square"
+     }
+    ],
+    "duration": 4090.38443
+   },
+   "control_only": {
+    "id": "cell_002_r000_control_only",
+    "cell": "cell_002",
+    "repeat": 0,
+    "mode": "control_only",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 60,
+      "stop": 619.145,
+      "on": false
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 0.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -1.1344640137963142,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     }
+    ],
+    "duration": 619.51443
+   }
+  }
+ },
+ "cell_003": {
+  "cell": {
+   "id": "cell_003",
+   "model": "saved",
+   "value": -1.0471975511965976,
+   "control_fraction": 1.0,
+   "protocol": {
+    "version": 1,
+    "control_ratio": 0.5,
+    "fractions": [
+     0,
+     0.35,
+     0.5,
+     0.65,
+     1
+    ],
+    "stationary": {
+     "duration": 619.51443,
+     "window": [
+      60,
+      95
+     ]
+    },
+    "phase": {
+     "time": 40,
+     "pre": [
+      25,
+      35
+     ],
+     "post": [
+      65,
+      619.145
+     ],
+     "shifts": [
+      -0.7853981633974483,
+      0.7853981633974483
+     ]
+    },
+    "cycles": {
+     "count": 3,
+     "block_duration": 584.145,
+     "window": 10,
+     "stride": 1,
+     "dwell_windows": 3
+    },
+    "criteria": {
+     "on_min": 0.95,
+     "off_max": 0.3,
+     "frequency_tolerance": 0.01,
+     "max_slips": 0,
+     "slip_hysteresis": 0.7853981633974483
+    },
+    "weights": {
+     "contrast": 1,
+     "difference": 1,
+     "phase": 1,
+     "off": 2,
+     "on": 2,
+     "leakage": 2,
+     "input": 2,
+     "monotonicity": 0.5,
+     "cycles": 1
+    },
+    "objective_cycles": false,
+    "training_disorder": 0.0,
+    "robustness": {
+     "stiffness_fractions": [
+      0,
+      0.05,
+      0.1
+     ],
+     "temperature_offsets": [
+      0,
+      0.01,
+      0.1
+     ]
+    },
+    "map": {
+     "frequency_ratios": [
+      0.9,
+      0.95,
+      1,
+      1.05,
+      1.1
+     ],
+     "control_fractions": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+     ]
+    }
+   },
+   "settle": 20.0,
+   "outputs": [
+    5
+   ],
+   "input": 0
+  },
+  "tasks": {
+   "high_base": {
+    "id": "cell_003_r000_high_base",
+    "cell": "cell_003",
+    "repeat": 0,
+    "mode": "high_base",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 60,
+      "stop": 619.145,
+      "on": true
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 0.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -1.0471975511965976,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     }
+    ],
+    "duration": 619.51443
+   },
+   "high_negative": {
+    "id": "cell_003_r000_high_negative",
+    "cell": "cell_003",
+    "repeat": 0,
+    "mode": "high_negative",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 60,
+      "stop": 619.145,
+      "on": true
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 0.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 40,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -1.0471975511965976,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": -0.7853981633974483,
+      "start": 40,
+      "stop": 619.51443,
+      "waveform": "square"
+     }
+    ],
+    "duration": 619.51443
+   },
+   "high_positive": {
+    "id": "cell_003_r000_high_positive",
+    "cell": "cell_003",
+    "repeat": 0,
+    "mode": "high_positive",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 60,
+      "stop": 619.145,
+      "on": true
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 0.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 40,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -1.0471975511965976,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0.7853981633974483,
+      "start": 40,
+      "stop": 619.51443,
+      "waveform": "square"
+     }
+    ],
+    "duration": 619.51443
+   },
+   "cycles": {
+    "id": "cell_003_r000_cycles",
+    "cell": "cell_003",
+    "repeat": 0,
+    "mode": "cycles",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 1.0,
+      "stop": 585.145,
+      "on": false,
+      "amplitude": 0.0
+     },
+     {
+      "index": 1,
+      "start": 585.145,
+      "stop": 1169.29,
+      "on": true,
+      "amplitude": 1.5
+     },
+     {
+      "index": 2,
+      "start": 1169.29,
+      "stop": 1753.435,
+      "on": false,
+      "amplitude": 0.0
+     },
+     {
+      "index": 3,
+      "start": 1753.435,
+      "stop": 2337.58,
+      "on": true,
+      "amplitude": 1.5
+     },
+     {
+      "index": 4,
+      "start": 2337.58,
+      "stop": 2921.725,
+      "on": false,
+      "amplitude": 0.0
+     },
+     {
+      "index": 5,
+      "start": 2921.725,
+      "stop": 3505.87,
+      "on": true,
+      "amplitude": 1.5
+     },
+     {
+      "index": 6,
+      "start": 3505.87,
+      "stop": 4090.015,
+      "on": false,
+      "amplitude": 0.0
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 20.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 4090.38443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": -1.0471975511965976,
+      "start": 1.0,
+      "stop": 585.145,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -1.0471975511965976,
+      "start": 585.145,
+      "stop": 1169.29,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": -1.0471975511965976,
+      "start": 1169.29,
+      "stop": 1753.435,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -1.0471975511965976,
+      "start": 1753.435,
+      "stop": 2337.58,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": -1.0471975511965976,
+      "start": 2337.58,
+      "stop": 2921.725,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -1.0471975511965976,
+      "start": 2921.725,
+      "stop": 3505.87,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": -1.0471975511965976,
+      "start": 3505.87,
+      "stop": 4090.015,
+      "waveform": "square"
+     }
+    ],
+    "duration": 4090.38443
+   },
+   "control_only": {
+    "id": "cell_003_r000_control_only",
+    "cell": "cell_003",
+    "repeat": 0,
+    "mode": "control_only",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 60,
+      "stop": 619.145,
+      "on": false
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 0.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -1.0471975511965976,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     }
+    ],
+    "duration": 619.51443
+   }
+  }
+ },
+ "cell_004": {
+  "cell": {
+   "id": "cell_004",
+   "model": "saved",
+   "value": -0.9599310885968813,
+   "control_fraction": 1.0,
+   "protocol": {
+    "version": 1,
+    "control_ratio": 0.5,
+    "fractions": [
+     0,
+     0.35,
+     0.5,
+     0.65,
+     1
+    ],
+    "stationary": {
+     "duration": 619.51443,
+     "window": [
+      60,
+      95
+     ]
+    },
+    "phase": {
+     "time": 40,
+     "pre": [
+      25,
+      35
+     ],
+     "post": [
+      65,
+      619.145
+     ],
+     "shifts": [
+      -0.7853981633974483,
+      0.7853981633974483
+     ]
+    },
+    "cycles": {
+     "count": 3,
+     "block_duration": 584.145,
+     "window": 10,
+     "stride": 1,
+     "dwell_windows": 3
+    },
+    "criteria": {
+     "on_min": 0.95,
+     "off_max": 0.3,
+     "frequency_tolerance": 0.01,
+     "max_slips": 0,
+     "slip_hysteresis": 0.7853981633974483
+    },
+    "weights": {
+     "contrast": 1,
+     "difference": 1,
+     "phase": 1,
+     "off": 2,
+     "on": 2,
+     "leakage": 2,
+     "input": 2,
+     "monotonicity": 0.5,
+     "cycles": 1
+    },
+    "objective_cycles": false,
+    "training_disorder": 0.0,
+    "robustness": {
+     "stiffness_fractions": [
+      0,
+      0.05,
+      0.1
+     ],
+     "temperature_offsets": [
+      0,
+      0.01,
+      0.1
+     ]
+    },
+    "map": {
+     "frequency_ratios": [
+      0.9,
+      0.95,
+      1,
+      1.05,
+      1.1
+     ],
+     "control_fractions": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+     ]
+    }
+   },
+   "settle": 20.0,
+   "outputs": [
+    5
+   ],
+   "input": 0
+  },
+  "tasks": {
+   "high_base": {
+    "id": "cell_004_r000_high_base",
+    "cell": "cell_004",
+    "repeat": 0,
+    "mode": "high_base",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 60,
+      "stop": 619.145,
+      "on": true
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 0.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -0.9599310885968813,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     }
+    ],
+    "duration": 619.51443
+   },
+   "high_negative": {
+    "id": "cell_004_r000_high_negative",
+    "cell": "cell_004",
+    "repeat": 0,
+    "mode": "high_negative",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 60,
+      "stop": 619.145,
+      "on": true
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 0.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 40,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -0.9599310885968813,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": -0.7853981633974483,
+      "start": 40,
+      "stop": 619.51443,
+      "waveform": "square"
+     }
+    ],
+    "duration": 619.51443
+   },
+   "high_positive": {
+    "id": "cell_004_r000_high_positive",
+    "cell": "cell_004",
+    "repeat": 0,
+    "mode": "high_positive",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 60,
+      "stop": 619.145,
+      "on": true
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 0.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 40,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -0.9599310885968813,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0.7853981633974483,
+      "start": 40,
+      "stop": 619.51443,
+      "waveform": "square"
+     }
+    ],
+    "duration": 619.51443
+   },
+   "cycles": {
+    "id": "cell_004_r000_cycles",
+    "cell": "cell_004",
+    "repeat": 0,
+    "mode": "cycles",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 1.0,
+      "stop": 585.145,
+      "on": false,
+      "amplitude": 0.0
+     },
+     {
+      "index": 1,
+      "start": 585.145,
+      "stop": 1169.29,
+      "on": true,
+      "amplitude": 1.5
+     },
+     {
+      "index": 2,
+      "start": 1169.29,
+      "stop": 1753.435,
+      "on": false,
+      "amplitude": 0.0
+     },
+     {
+      "index": 3,
+      "start": 1753.435,
+      "stop": 2337.58,
+      "on": true,
+      "amplitude": 1.5
+     },
+     {
+      "index": 4,
+      "start": 2337.58,
+      "stop": 2921.725,
+      "on": false,
+      "amplitude": 0.0
+     },
+     {
+      "index": 5,
+      "start": 2921.725,
+      "stop": 3505.87,
+      "on": true,
+      "amplitude": 1.5
+     },
+     {
+      "index": 6,
+      "start": 3505.87,
+      "stop": 4090.015,
+      "on": false,
+      "amplitude": 0.0
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 20.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 4090.38443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": -0.9599310885968813,
+      "start": 1.0,
+      "stop": 585.145,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -0.9599310885968813,
+      "start": 585.145,
+      "stop": 1169.29,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": -0.9599310885968813,
+      "start": 1169.29,
+      "stop": 1753.435,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -0.9599310885968813,
+      "start": 1753.435,
+      "stop": 2337.58,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": -0.9599310885968813,
+      "start": 2337.58,
+      "stop": 2921.725,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -0.9599310885968813,
+      "start": 2921.725,
+      "stop": 3505.87,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": -0.9599310885968813,
+      "start": 3505.87,
+      "stop": 4090.015,
+      "waveform": "square"
+     }
+    ],
+    "duration": 4090.38443
+   },
+   "control_only": {
+    "id": "cell_004_r000_control_only",
+    "cell": "cell_004",
+    "repeat": 0,
+    "mode": "control_only",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 60,
+      "stop": 619.145,
+      "on": false
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 0.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -0.9599310885968813,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     }
+    ],
+    "duration": 619.51443
+   }
+  }
+ },
+ "cell_005": {
+  "cell": {
+   "id": "cell_005",
+   "model": "saved",
+   "value": -0.8726646259971648,
+   "control_fraction": 1.0,
+   "protocol": {
+    "version": 1,
+    "control_ratio": 0.5,
+    "fractions": [
+     0,
+     0.35,
+     0.5,
+     0.65,
+     1
+    ],
+    "stationary": {
+     "duration": 619.51443,
+     "window": [
+      60,
+      95
+     ]
+    },
+    "phase": {
+     "time": 40,
+     "pre": [
+      25,
+      35
+     ],
+     "post": [
+      65,
+      619.145
+     ],
+     "shifts": [
+      -0.7853981633974483,
+      0.7853981633974483
+     ]
+    },
+    "cycles": {
+     "count": 3,
+     "block_duration": 584.145,
+     "window": 10,
+     "stride": 1,
+     "dwell_windows": 3
+    },
+    "criteria": {
+     "on_min": 0.95,
+     "off_max": 0.3,
+     "frequency_tolerance": 0.01,
+     "max_slips": 0,
+     "slip_hysteresis": 0.7853981633974483
+    },
+    "weights": {
+     "contrast": 1,
+     "difference": 1,
+     "phase": 1,
+     "off": 2,
+     "on": 2,
+     "leakage": 2,
+     "input": 2,
+     "monotonicity": 0.5,
+     "cycles": 1
+    },
+    "objective_cycles": false,
+    "training_disorder": 0.0,
+    "robustness": {
+     "stiffness_fractions": [
+      0,
+      0.05,
+      0.1
+     ],
+     "temperature_offsets": [
+      0,
+      0.01,
+      0.1
+     ]
+    },
+    "map": {
+     "frequency_ratios": [
+      0.9,
+      0.95,
+      1,
+      1.05,
+      1.1
+     ],
+     "control_fractions": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+     ]
+    }
+   },
+   "settle": 20.0,
+   "outputs": [
+    5
+   ],
+   "input": 0
+  },
+  "tasks": {
+   "high_base": {
+    "id": "cell_005_r000_high_base",
+    "cell": "cell_005",
+    "repeat": 0,
+    "mode": "high_base",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 60,
+      "stop": 619.145,
+      "on": true
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 0.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -0.8726646259971648,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     }
+    ],
+    "duration": 619.51443
+   },
+   "high_negative": {
+    "id": "cell_005_r000_high_negative",
+    "cell": "cell_005",
+    "repeat": 0,
+    "mode": "high_negative",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 60,
+      "stop": 619.145,
+      "on": true
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 0.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 40,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -0.8726646259971648,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": -0.7853981633974483,
+      "start": 40,
+      "stop": 619.51443,
+      "waveform": "square"
+     }
+    ],
+    "duration": 619.51443
+   },
+   "high_positive": {
+    "id": "cell_005_r000_high_positive",
+    "cell": "cell_005",
+    "repeat": 0,
+    "mode": "high_positive",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 60,
+      "stop": 619.145,
+      "on": true
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 0.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 40,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -0.8726646259971648,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0.7853981633974483,
+      "start": 40,
+      "stop": 619.51443,
+      "waveform": "square"
+     }
+    ],
+    "duration": 619.51443
+   },
+   "cycles": {
+    "id": "cell_005_r000_cycles",
+    "cell": "cell_005",
+    "repeat": 0,
+    "mode": "cycles",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 1.0,
+      "stop": 585.145,
+      "on": false,
+      "amplitude": 0.0
+     },
+     {
+      "index": 1,
+      "start": 585.145,
+      "stop": 1169.29,
+      "on": true,
+      "amplitude": 1.5
+     },
+     {
+      "index": 2,
+      "start": 1169.29,
+      "stop": 1753.435,
+      "on": false,
+      "amplitude": 0.0
+     },
+     {
+      "index": 3,
+      "start": 1753.435,
+      "stop": 2337.58,
+      "on": true,
+      "amplitude": 1.5
+     },
+     {
+      "index": 4,
+      "start": 2337.58,
+      "stop": 2921.725,
+      "on": false,
+      "amplitude": 0.0
+     },
+     {
+      "index": 5,
+      "start": 2921.725,
+      "stop": 3505.87,
+      "on": true,
+      "amplitude": 1.5
+     },
+     {
+      "index": 6,
+      "start": 3505.87,
+      "stop": 4090.015,
+      "on": false,
+      "amplitude": 0.0
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 20.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 4090.38443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": -0.8726646259971648,
+      "start": 1.0,
+      "stop": 585.145,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -0.8726646259971648,
+      "start": 585.145,
+      "stop": 1169.29,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": -0.8726646259971648,
+      "start": 1169.29,
+      "stop": 1753.435,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -0.8726646259971648,
+      "start": 1753.435,
+      "stop": 2337.58,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": -0.8726646259971648,
+      "start": 2337.58,
+      "stop": 2921.725,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -0.8726646259971648,
+      "start": 2921.725,
+      "stop": 3505.87,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": -0.8726646259971648,
+      "start": 3505.87,
+      "stop": 4090.015,
+      "waveform": "square"
+     }
+    ],
+    "duration": 4090.38443
+   },
+   "control_only": {
+    "id": "cell_005_r000_control_only",
+    "cell": "cell_005",
+    "repeat": 0,
+    "mode": "control_only",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 60,
+      "stop": 619.145,
+      "on": false
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 0.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": -0.8726646259971648,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     }
+    ],
+    "duration": 619.51443
+   }
+  }
+ },
+ "cell_006": {
+  "cell": {
+   "id": "cell_006",
+   "model": "saved",
+   "value": 0.0,
+   "control_fraction": 1.0,
+   "protocol": {
+    "version": 1,
+    "control_ratio": 0.5,
+    "fractions": [
+     0,
+     0.35,
+     0.5,
+     0.65,
+     1
+    ],
+    "stationary": {
+     "duration": 619.51443,
+     "window": [
+      60,
+      95
+     ]
+    },
+    "phase": {
+     "time": 40,
+     "pre": [
+      25,
+      35
+     ],
+     "post": [
+      65,
+      619.145
+     ],
+     "shifts": [
+      -0.7853981633974483,
+      0.7853981633974483
+     ]
+    },
+    "cycles": {
+     "count": 3,
+     "block_duration": 584.145,
+     "window": 10,
+     "stride": 1,
+     "dwell_windows": 3
+    },
+    "criteria": {
+     "on_min": 0.95,
+     "off_max": 0.3,
+     "frequency_tolerance": 0.01,
+     "max_slips": 0,
+     "slip_hysteresis": 0.7853981633974483
+    },
+    "weights": {
+     "contrast": 1,
+     "difference": 1,
+     "phase": 1,
+     "off": 2,
+     "on": 2,
+     "leakage": 2,
+     "input": 2,
+     "monotonicity": 0.5,
+     "cycles": 1
+    },
+    "objective_cycles": false,
+    "training_disorder": 0.0,
+    "robustness": {
+     "stiffness_fractions": [
+      0,
+      0.05,
+      0.1
+     ],
+     "temperature_offsets": [
+      0,
+      0.01,
+      0.1
+     ]
+    },
+    "map": {
+     "frequency_ratios": [
+      0.9,
+      0.95,
+      1,
+      1.05,
+      1.1
+     ],
+     "control_fractions": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+     ]
+    }
+   },
+   "settle": 20.0,
+   "outputs": [
+    5
+   ],
+   "input": 0
+  },
+  "tasks": {
+   "high_base": {
+    "id": "cell_006_r000_high_base",
+    "cell": "cell_006",
+    "repeat": 0,
+    "mode": "high_base",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 60,
+      "stop": 619.145,
+      "on": true
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 0.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": 0.0,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     }
+    ],
+    "duration": 619.51443
+   },
+   "high_negative": {
+    "id": "cell_006_r000_high_negative",
+    "cell": "cell_006",
+    "repeat": 0,
+    "mode": "high_negative",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 60,
+      "stop": 619.145,
+      "on": true
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 0.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 40,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": 0.0,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": -0.7853981633974483,
+      "start": 40,
+      "stop": 619.51443,
+      "waveform": "square"
+     }
+    ],
+    "duration": 619.51443
+   },
+   "high_positive": {
+    "id": "cell_006_r000_high_positive",
+    "cell": "cell_006",
+    "repeat": 0,
+    "mode": "high_positive",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 60,
+      "stop": 619.145,
+      "on": true
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 0.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 40,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": 0.0,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0.7853981633974483,
+      "start": 40,
+      "stop": 619.51443,
+      "waveform": "square"
+     }
+    ],
+    "duration": 619.51443
+   },
+   "cycles": {
+    "id": "cell_006_r000_cycles",
+    "cell": "cell_006",
+    "repeat": 0,
+    "mode": "cycles",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 1.0,
+      "stop": 585.145,
+      "on": false,
+      "amplitude": 0.0
+     },
+     {
+      "index": 1,
+      "start": 585.145,
+      "stop": 1169.29,
+      "on": true,
+      "amplitude": 1.5
+     },
+     {
+      "index": 2,
+      "start": 1169.29,
+      "stop": 1753.435,
+      "on": false,
+      "amplitude": 0.0
+     },
+     {
+      "index": 3,
+      "start": 1753.435,
+      "stop": 2337.58,
+      "on": true,
+      "amplitude": 1.5
+     },
+     {
+      "index": 4,
+      "start": 2337.58,
+      "stop": 2921.725,
+      "on": false,
+      "amplitude": 0.0
+     },
+     {
+      "index": 5,
+      "start": 2921.725,
+      "stop": 3505.87,
+      "on": true,
+      "amplitude": 1.5
+     },
+     {
+      "index": 6,
+      "start": 3505.87,
+      "stop": 4090.015,
+      "on": false,
+      "amplitude": 0.0
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 20.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 3.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 4090.38443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": 0.0,
+      "start": 1.0,
+      "stop": 585.145,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": 0.0,
+      "start": 585.145,
+      "stop": 1169.29,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": 0.0,
+      "start": 1169.29,
+      "stop": 1753.435,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": 0.0,
+      "start": 1753.435,
+      "stop": 2337.58,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": 0.0,
+      "start": 2337.58,
+      "stop": 2921.725,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": 0.0,
+      "start": 2921.725,
+      "stop": 3505.87,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": 0.0,
+      "start": 3505.87,
+      "stop": 4090.015,
+      "waveform": "square"
+     }
+    ],
+    "duration": 4090.38443
+   },
+   "control_only": {
+    "id": "cell_006_r000_control_only",
+    "cell": "cell_006",
+    "repeat": 0,
+    "mode": "control_only",
+    "model": "saved",
+    "blocks": [
+     {
+      "index": 0,
+      "start": 60,
+      "stop": 619.145,
+      "on": false
+     }
+    ],
+    "protocol": {
+     "version": 1,
+     "control_ratio": 0.5,
+     "fractions": [
+      0,
+      0.35,
+      0.5,
+      0.65,
+      1
+     ],
+     "stationary": {
+      "duration": 619.51443,
+      "window": [
+       60,
+       95
+      ]
+     },
+     "phase": {
+      "time": 40,
+      "pre": [
+       25,
+       35
+      ],
+      "post": [
+       65,
+       619.145
+      ],
+      "shifts": [
+       -0.7853981633974483,
+       0.7853981633974483
+      ]
+     },
+     "cycles": {
+      "count": 3,
+      "block_duration": 584.145,
+      "window": 10,
+      "stride": 1,
+      "dwell_windows": 3
+     },
+     "criteria": {
+      "on_min": 0.95,
+      "off_max": 0.3,
+      "frequency_tolerance": 0.01,
+      "max_slips": 0,
+      "slip_hysteresis": 0.7853981633974483
+     },
+     "weights": {
+      "contrast": 1,
+      "difference": 1,
+      "phase": 1,
+      "off": 2,
+      "on": 2,
+      "leakage": 2,
+      "input": 2,
+      "monotonicity": 0.5,
+      "cycles": 1
+     },
+     "objective_cycles": false,
+     "training_disorder": 0.0,
+     "robustness": {
+      "stiffness_fractions": [
+       0,
+       0.05,
+       0.1
+      ],
+      "temperature_offsets": [
+       0,
+       0.01,
+       0.1
+      ]
+     },
+     "map": {
+      "frequency_ratios": [
+       0.9,
+       0.95,
+       1,
+       1.05,
+       1.1
+      ],
+      "control_fractions": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ]
+     }
+    },
+    "settle": 0.0,
+    "r3_reference": 3.0,
+    "drives": [
+     {
+      "targets": [
+       0
+      ],
+      "amplitude": 0.0,
+      "period": 0.184715,
+      "phase": 0,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     },
+     {
+      "targets": [
+       2
+      ],
+      "amplitude": 1.5,
+      "period": 0.184715,
+      "phase": 0.0,
+      "start": 1,
+      "stop": 619.51443,
+      "waveform": "square"
+     }
+    ],
+    "duration": 619.51443
+   }
+  }
+ }
+}
