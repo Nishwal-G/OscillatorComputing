@@ -1,0 +1,2 @@
+# Additional dependency for CMA-ES only; retain the existing requirements.txt.
+cma==4.4.0
