@@ -1,0 +1,13 @@
+# Working with the archived study
+
+The original GitHub snapshot was commit `3290c4eda083d84a75a072e1265cced589eec4e0`. The active implementations and tests came from the Blade source export. Before repackaging, all 44 Python and configuration entries listed in the campaign manifest matched the source export. The remaining entry is the original Linux executable's hash. The C++ source and build script are included. A new build can differ byte for byte between compilers and hosts.
+
+- `reference/six_bead_T/settings.json` records the original manifest. Its absolute paths document the machine that produced the measurements. New runs resolve the report inside their own run directory.
+- `report_4da8d01a26dc/source/*/baseline/score.json` holds each selected configuration. The four named JSON files in `configs/six_bead_T/` are extracted from these records. The starting search layout and common schedules remain in `six_bead_campaign/start.json` and `protocol.json`.
+- `report_4da8d01a26dc/characterisation/` and `messages/` hold the original numerical tables and figures. Use `kind=random` and `bead=5` in the bit table for fixed-gate error rates. Average within a word before estimating uncertainty across its ten repeats.
+- `six_bead_figures/slopes.csv` holds finite differences of locking and signed phase transfer. `six_bead_dec01/message_cells.csv` holds 150 word-assay operating points. They measure different responses.
+- `six_bead_dec01/scored_proposals.csv` includes bead 2 and 3 for every valid trial. This suffices to redraw lower-branch tilt and bend, including accepted-state paths. The reference includes the original full geometry-path figure. Redrawing all four free beads' paths requires the SQLite checkpoints from a search. Those large checkpoints and the original per-trajectory NPZ caches were outside the supplied results ZIP.
+- `reference/seven_bead/` includes the earlier validation-source archive and characterisation tables. Extract the archive to a working directory, then pass the extracted shortlist directory as `--source` to the earlier characterisation driver. The seven-bead benchmark also supports regenerating reference trajectories from the included configuration.
+- `docs/six-bead-study.pdf` describes the model, parameter choices, optimisation and reported results.
+
+The repository keeps published measurements separate from new solver output. Search and message caches retain provenance checks. Rebuilt or reorganised code gets a fresh run directory, even when it reproduces the same scientific measurements. Bit-for-bit agreement across different random-number libraries, C++ standard libraries and compilers is not assumed.
