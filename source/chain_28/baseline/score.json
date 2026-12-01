@@ -1,0 +1,157 @@
+{
+  "configuration": {
+    "num_beads": 6,
+    "amplitude": 3.0,
+    "base_distance": 12.0,
+    "bead_radius": 1.0,
+    "dt": 6.25e-06,
+    "total_time": 619.51443,
+    "viscosity": 0.006,
+    "alpha": 0.5,
+    "kx": 10,
+    "beta": 2,
+    "ky": 10,
+    "temperature": 0,
+    "sampling_feedback": 400,
+    "sampling_write": 738,
+    "epsilon": 0.3,
+    "velox": 0.0,
+    "ks": 0.0,
+    "fl0": 0.25,
+    "veloy": 0.0,
+    "F0": 2.5,
+    "T_signal": 0.184715,
+    "default_lambda": 0,
+    "distances": [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    "lambdas": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "kx_per_bead": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "ky_per_bead": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "signal_beads": [
+      0.0
+    ],
+    "mobility": "rotne_prager",
+    "wall_height": 6.0,
+    "shear_x": 0.0,
+    "shear_y": 0.0,
+    "angles_deg": [
+      0,
+      -8.31923197466594,
+      -32.028755623474495,
+      103.57962011209844,
+      0,
+      -28.171204475254626
+    ],
+    "alpha_per_bead": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "beta_per_bead": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "amplitude_per_bead": [
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0
+    ],
+    "epsilon_per_bead": [
+      0.3,
+      0.3,
+      0.3,
+      0.3,
+      0.3,
+      0.3
+    ],
+    "drives": [
+      {
+        "targets": [
+          0
+        ],
+        "amplitude": 3.0,
+        "period": 0.184715,
+        "phase": 0,
+        "start": 1,
+        "stop": 619.51443,
+        "waveform": "square"
+      },
+      {
+        "targets": [
+          2
+        ],
+        "amplitude": 1.5,
+        "period": 0.184715,
+        "phase": -1.0471975511965976,
+        "start": 1,
+        "stop": 619.51443,
+        "waveform": "square"
+      }
+    ],
+    "reference_x": [
+      -24,
+      -12.46380851663615,
+      11.774787966673431,
+      -3.576329682056315,
+      0,
+      13.783973901300644
+    ],
+    "reference_y": [
+      0,
+      -3.916167282292183,
+      -31.447915701951775,
+      -16.938989053030554,
+      0,
+      -2.6391783847303296
+    ],
+    "groups": {
+      "input": [
+        0
+      ],
+      "control": [
+        2
+      ],
+      "output": [
+        5
+      ]
+    },
+    "direct_traps": true,
+    "seed": 2022500000
+  }
+}
